@@ -1,0 +1,16 @@
+# runtime
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.env
+
+# output artifacts (don't commit recon output)
+subout-*/
+*.png
+*.json
+!report.json
+
+# os
+.DS_Store
